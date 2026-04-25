@@ -1,0 +1,30 @@
+Bazaar Doctor
+Source: https://api.cdp.coinbase.com/platform/v2/x402/discovery/search query='crypto news'
+Audited services: 3
+
+Average readiness score: 91.0/100
+Payment challenges observed: 2
+Unreachable services: 0
+
+Lowest-scoring services
+
+- 79/100 [C] https://x402.coinstats.app/news/type/:type
+  Probe: templated_url (templated_url)
+  Score: live 12/30, payment 20/20, metadata 22/25, discovery 15/15, agent 10/10
+  Issues:
+    - Resource URL contains template parameters and cannot be safely probed literally.
+  Next steps:
+    - Add Bazaar input examples or resolve the template before running liveness checks.
+    - Add logo or favicon metadata once Bazaar supports service-provided artwork.
+
+- 97/100 [A] https://x402.coinstats.app/news
+  Probe: payment_required (HTTP 402, payment_required, 262ms, via GET)
+  Score: live 30/30, payment 20/20, metadata 22/25, discovery 15/15, agent 10/10
+  Next steps:
+    - Add logo or favicon metadata once Bazaar supports service-provided artwork.
+
+- 97/100 [A] https://alpha.palmvox.com/api/crypto/news
+  Probe: payment_required (HTTP 402, payment_required, 292ms, via GET)
+  Score: live 30/30, payment 20/20, metadata 22/25, discovery 15/15, agent 10/10
+  Next steps:
+    - Add logo or favicon metadata once Bazaar supports service-provided artwork.

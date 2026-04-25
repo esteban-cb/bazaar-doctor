@@ -1,0 +1,38 @@
+{
+  "name": "bazaar-doctor",
+  "version": "0.3.0",
+  "description": "Audit x402 Bazaar services for liveness, x402 protocol compliance, discoverability, and agent readiness.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "x402",
+    "bazaar",
+    "agentic-commerce",
+    "cdp",
+    "coinbase"
+  ],
+  "files": [
+    "bin/*.js",
+    "scripts/*.js",
+    "bazaar_doctor/*.py",
+    ".claude/skills/bazaar-doctor/SKILL.md",
+    ".claude/skills/bazaar-doctor/examples.md",
+    "docs/images/*.svg",
+    "pyproject.toml",
+    "AGENTS.md",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "bin": {
+    "bazaar-doctor": "./bin/bazaar-doctor.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.js",
+    "doctor": "node ./bin/bazaar-doctor.js",
+    "setup:dev": "node ./scripts/postinstall.js --dev",
+    "smoke": "node ./bin/bazaar-doctor.js scan --query \"crypto news\" --limit 3 --concurrency 3"
+  }
+}

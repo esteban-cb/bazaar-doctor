@@ -1,0 +1,13 @@
+tx 0x1ed9b36b6873a8dcf60ab62730de039ccaef0d9fa61f0017ed2632cda279f882
+status 1
+block 40683508
+from 0xd407e409E34E0b9afb99EcCeb609bDbcD5e7f1bf
+to 0x036CbD53842c5426634e7929541eC2318f3dCF7e
+gas_used 102864
+effective_gas_price 6000000
+logs 2
+transfer_token 0x036CbD53842c5426634e7929541eC2318f3dCF7e
+transfer_from 0xbB909113484E2D64AC0d8A377224188d74e5f92a
+transfer_to 0x43D257A6398bDf3dB60edDa1C306CC786Fc39a00
+transfer_amount_units 1000
+transfer_amount_usdc 0.001

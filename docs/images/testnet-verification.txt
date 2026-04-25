@@ -1,0 +1,15 @@
+Bazaar Doctor v0.3.0
+
+Real Base Sepolia x402 payment verification
+
+buyer            0xbB909113484E2D64AC0d8A377224188d74e5f92a
+recipient        0x43D257A6398bDf3dB60edDa1C306CC786Fc39a00
+payment tx       0x1ed9b36b6873a8dcf60ab62730de039ccaef0d9fa61f0017ed2632cda279f882
+
+buyer_usdc_before     1000000
+buyer_usdc_after       999000
+recipient_usdc_before       0
+recipient_usdc_after    1000
+
+response_status  200
+payment_header   PAYMENT-RESPONSE present
